@@ -1,0 +1,7 @@
+===== Startup exception =====
+Traceback (most recent call last):
+  File "D:\face_recognition_framework\web_vers1\backend\app\main.py", line 65, in <module>
+    from app.core.config import settings
+  File "D:\face_recognition_framework\web_vers1\backend\app\core\config.py", line 14, in <module>
+    from pydantic_settings import BaseSettings, SettingsConfigDict
+ModuleNotFoundError: No module named 'pydantic_settings'
